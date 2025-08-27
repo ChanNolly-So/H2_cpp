@@ -1,0 +1,3 @@
+Full name: lu lu
+Scores: 55 50 80 90 100 
+Average: 75

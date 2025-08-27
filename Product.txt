@@ -1,0 +1,7 @@
+Product Name:cake
+Price:$5
+Product Name:Coffee
+Price:$8
+Product Name:Matcha
+Price:$27
+Total Price:$40
